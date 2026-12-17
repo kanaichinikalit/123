@@ -1,0 +1,9 @@
+{
+  "entity.szc_mobs.owl": "Owl",
+  "item.szc_mobs.owl_spawn_egg": "Owl Spawn Egg",
+  "subtitles.szc_mobs.owl.ambient": "Owl hoots",
+  "subtitles.szc_mobs.owl.hurt": "Owl hurts",
+  "subtitles.szc_mobs.owl.death": "Owl dies",
+  "entity.szc_mobs.mimic": "Mimic",
+  "item.szc_mobs.mimic_spawn_egg": "Mimic Spawn Egg"
+}

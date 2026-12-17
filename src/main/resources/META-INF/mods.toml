@@ -1,0 +1,32 @@
+modLoader="javafml"
+loaderVersion="[43,)"
+license="MIT"
+
+[[mods]]
+modId="szc_mobs"
+version="${file.jarVersion}"
+displayName="SZC Mobs"
+description='''
+Mobs do modpack SECTOR ZERO CORP.
+'''
+
+[[dependencies.szc_mobs]]
+    modId="forge"
+    mandatory=true
+    versionRange="[43,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.szc_mobs]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.19.2,1.20)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.szc_mobs]]
+    modId="geckolib3"
+    mandatory=true
+    versionRange="[3.1.40,)"
+    ordering="AFTER"
+    side="BOTH"

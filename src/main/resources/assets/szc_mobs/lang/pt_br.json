@@ -1,0 +1,9 @@
+{
+  "entity.szc_mobs.owl": "Coruja",
+  "item.szc_mobs.owl_spawn_egg": "Ovo de Spawn de Coruja",
+  "subtitles.szc_mobs.owl.ambient": "Coruja pia",
+  "subtitles.szc_mobs.owl.hurt": "Coruja se machuca",
+  "subtitles.szc_mobs.owl.death": "Coruja morre",
+  "entity.szc_mobs.mimic": "Imitador",
+  "item.szc_mobs.mimic_spawn_egg": "Ovo de Spawn de Imitador"
+}

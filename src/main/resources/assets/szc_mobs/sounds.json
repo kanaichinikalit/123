@@ -1,0 +1,5 @@
+{
+  "owl.ambient": { "sounds": ["szc_mobs:owl_ambient", "szc_mobs:owl_ambient2", "szc_mobs:owl_ambient3"], "subtitle": "subtitles.szc_mobs.owl.ambient" },
+  "owl.hurt":    { "sounds": ["szc_mobs:owl_hurt"],  "subtitle": "subtitles.szc_mobs.owl.hurt" },
+  "owl.death":   { "sounds": ["szc_mobs:owl_death"], "subtitle": "subtitles.szc_mobs.owl.death" }
+}
